@@ -24,3 +24,5 @@ Visit the [uPhotogifts website](https://uphotogifts.com/) to explore personalise
 Articles are written in Markdown (`.md`) so they are easy to review, edit and publish.
 
 - **Calendar Printing Services: What to Expect When You Order** — A simple guide to calendar styles, sizes, ordering, delivery, business logos and pricing. [Read the article](blog/calendar-printing-services-what-to-expect.md)
+
+- **Personalised Calendars: How to Make One With Your Own Photos** — A practical guide to calendar styles, sizes, photo ideas, ordering and pricing. [Read the article](blog/personalised-calendars-how-to-make-one-with-photos.md)
