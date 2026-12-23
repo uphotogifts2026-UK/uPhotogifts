@@ -26,3 +26,5 @@ Articles are written in Markdown (`.md`) so they are easy to review, edit and pu
 - **Calendar Printing Services: What to Expect When You Order** — A simple guide to calendar styles, sizes, ordering, delivery, business logos and pricing. [Read the article](blog/calendar-printing-services-what-to-expect.md)
 
 - **Personalised Calendars: How to Make One With Your Own Photos** — A practical guide to calendar styles, sizes, photo ideas, ordering and pricing. [Read the article](blog/personalised-calendars-how-to-make-one-with-photos.md)
+
+- **Personalised Photo Gifts: Turn Pictures Into Presents** — Ideas, product types, prices and ordering tips for thoughtful photo gifts. [Read the article](blog/personalised-photo-gifts-turn-pictures-into-presents.md)
