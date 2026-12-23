@@ -7,12 +7,12 @@ Welcome to the uPhotogifts blog content repository. It contains Markdown article
 | Article | Description |
 |---|---|
 | [Layflat Photo Books: Are They Worth It?](blog/layflat-photo-books.md) | Product specifications, benefits, creation steps and frequently asked questions about layflat photo books. |
-| [Hardback vs Softback Photo Book: Which Should I Choose?](blog/hardback-vs-softback-photo-book.md) | A comparison of cover types, prices, sizes, protection and the best uses for each photo book. |
+| [Hardback vs Softback Photo Book: Which Should I Choose?](blog/hardback-vs-softback-photo-book.md) | A comparison of cover types, prices, sizes, protection and the best uses for each photo book. |\n| [Personalised Photo Books: How to Make One You'll Love](blog/personalised-photo-books-how-to-make-one.md) | A guide to photo book types, covers, sizes, paper, prices, design tips and ordering. |
 
 ## Browse the content
 
 - [Open the Layflat Photo Books article](blog/layflat-photo-books.md)
-- [Open the Hardback vs Softback Photo Book article](blog/hardback-vs-softback-photo-book.md)
+- [Open the Hardback vs Softback Photo Book article](blog/hardback-vs-softback-photo-book.md)\n- [Open the Personalised Photo Books article](blog/personalised-photo-books-how-to-make-one.md)
 - [Browse the blog folder](blog/)
 
 ## About uPhotogifts
