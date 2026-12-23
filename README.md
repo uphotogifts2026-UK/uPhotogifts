@@ -22,3 +22,5 @@ Visit the [uPhotogifts website](https://uphotogifts.com/) to explore personalise
 ## Content format
 
 Articles are written in Markdown (`.md`) so they are easy to review, edit and publish.
+
+- **Calendar Printing Services: What to Expect When You Order** — A simple guide to calendar styles, sizes, ordering, delivery, business logos and pricing. [Read the article](blog/calendar-printing-services-what-to-expect.md)
